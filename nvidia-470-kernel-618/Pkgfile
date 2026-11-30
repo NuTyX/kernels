@@ -7,7 +7,7 @@ license="custom"
 
 name=nvidia-470-kernel-618
 version=470.256.02
-release=1
+release=2
 
 run=(kernel-618)
 KERNELNAME="${name#nvidia-470-}"
