@@ -1,4 +1,4 @@
-From bf68a66c5dd3210c7cb617fe1c6a9a51d85afb3d Mon Sep 17 00:00:00 2001
+From fe73a0aa0f2860f11d5f8216d24beb3f71779433 Mon Sep 17 00:00:00 2001
 From: Maximilian Luz <luzmaximilian@gmail.com>
 Date: Sat, 18 Feb 2023 01:02:49 +0100
 Subject: [PATCH] USB: quirks: Add USB_QUIRK_DELAY_INIT for Surface Go 3
@@ -37,9 +37,9 @@ index a8e5016fe..80e80977e 100644
  	{ USB_DEVICE(0x046a, 0x0023), .driver_info = USB_QUIRK_RESET_RESUME },
  
 -- 
-2.56.0
+2.56.1
 
-From ffb5b11807373e2fdc3b0c9b1a767c4b77f573fc Mon Sep 17 00:00:00 2001
+From 3f320cc768299cf1499e907561e8276f9f2ab0de Mon Sep 17 00:00:00 2001
 From: =?UTF-8?q?Jonas=20Dre=C3=9Fler?= <verdre@v0yd.nl>
 Date: Thu, 5 Nov 2020 13:09:45 +0100
 Subject: [PATCH] hid/multitouch: Turn off Type Cover keyboard backlight when
@@ -272,9 +272,9 @@ index 8dd69c6e7..f16e3aec6 100644
  	{ .driver_data = MT_CLS_GOOGLE,
  		HID_DEVICE(HID_BUS_ANY, HID_GROUP_ANY, USB_VENDOR_ID_GOOGLE,
 -- 
-2.56.0
+2.56.1
 
-From fe3fffe5fdd7b5066a802483299086d77b9a4056 Mon Sep 17 00:00:00 2001
+From 5ddf8095a77c199e14b7e62b28dc04cb50f96428 Mon Sep 17 00:00:00 2001
 From: PJungkamp <p.jungkamp@gmail.com>
 Date: Fri, 25 Feb 2022 12:04:25 +0100
 Subject: [PATCH] hid/multitouch: Add support for surface pro type cover tablet
@@ -571,5 +571,5 @@ index f16e3aec6..b19c58337 100644
  	unregister_pm_notifier(&td->pm_notifier);
  	timer_shutdown_sync(&td->release_timer);
 -- 
-2.56.0
+2.56.1
 
