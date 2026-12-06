@@ -7,8 +7,8 @@ contributors="Spiky"
 license="custom"
 
 name=nvidia-kernel-66
-version=620.70.06
-release=3
+version=620.85.02
+release=1
 
 run=(kernel-66)
 KERNELNAME="${name#nvidia-}"
