@@ -8,10 +8,10 @@ license="GPL, CDDL"
 
 run=(kernel-612)
 name=vboxhost-kernel-612
-version=7.2.22
-release=9
+version=7.2.24
+release=1
 
-buildr=175245
+buildr=175303
 _VBARCH=amd64
 KERNELNAME="${name#vboxhost-}"
 
