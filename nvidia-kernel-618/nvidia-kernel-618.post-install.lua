@@ -1,1 +1,1 @@
-cards.depmod("6.18.70-1-nutyx")
+cards.depmod("6.18.71-1-nutyx")
